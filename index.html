@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cat Quest ProMax</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-shell">
+    <header>
+      <div class="status">
+        <div>Level: <span id="level">1</span></div>
+        <div>Score: <span id="score">0</span></div>
+        <div>Money: <span id="money">0</span></div>
+      </div>
+      <button id="pauseButton" class="pause-btn">⏸ Pause</button>
+      <div class="hints">Press SPACE or tap to jump. Collect coins, dodge obstacles, unlock skins.</div>
+    </header>
+
+    <div class="canvas-container">
+      <canvas id="gameCanvas" width="900" height="450"></canvas>
+      <button id="nextLevelBtn" class="next-level-btn" style="display: none;">➜ NEXT LEVEL</button>
+    </div>
+
+    <div class="panels">
+      <div class="panel">
+        <h2>Upgrades (Click to Buy)</h2>
+        <div class="upgrade-row">
+          <button class="upgrade-btn" id="megaJumpBtn" data-upgrade="megaJump">
+            <div class="upgrade-title">Mega Jump</div>
+            <div class="upgrade-cost">20 coins</div>
+            <div class="upgrade-status">+5 jump power</div>
+          </button>
+          <button class="upgrade-btn" id="speedBoostBtn" data-upgrade="speedBoost">
+            <div class="upgrade-title">Speed Boost</div>
+            <div class="upgrade-cost">15 coins</div>
+            <div class="upgrade-status">Cat moves faster</div>
+          </button>
+          <button class="upgrade-btn" id="shieldBtn" data-upgrade="shield">
+            <div class="upgrade-title">Shield</div>
+            <div class="upgrade-cost">30 coins</div>
+            <div class="upgrade-status">1 hit protection</div>
+          </button>
+        </div>
+      </div>
+      <div class="panel">
+        <h2>Skins & Progress</h2>
+        <div id="skinName">Classic Cat</div>
+        <div class="skin-row">
+          <div class="skin-card unlocked">Classic Cat<br>0 pts</div>
+          <div class="skin-card" id="fancySkin">Orange Star Cat<br>50 pts</div>
+          <div class="skin-card" id="ninjaSkin">Ninja Cat<br>120 pts</div>
+          <div class="skin-card" id="royalSkin">Royal Cat<br>220 pts</div>
+        </div>
+        <div id="levelInfo" style="margin-top: 12px; font-size: 0.95rem;">Reach 25 points to unlock Level 2.</div>
+        <button id="restartButton">Restart Game</button>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
